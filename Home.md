@@ -35,9 +35,9 @@
 
 ### Examples:
 
-Emails and Blog Posts: Typically free-form and not bound by a specific structure or template.
+**Emails and Blog Posts:** Typically free-form and not bound by a specific structure or template.
 
-Social Media Content: Posts on platforms like Twitter or Facebook are generally unstructured and can vary greatly in format and length.
+**Social Media Content:** Posts on platforms like Twitter or Facebook are generally unstructured and can vary greatly in format and length.
 
 ## Summary
 
