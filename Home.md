@@ -39,7 +39,7 @@ Emails and Blog Posts: Typically free-form and not bound by a specific structure
 
 Social Media Content: Posts on platforms like Twitter or Facebook are generally unstructured and can vary greatly in format and length.
 
-*Summary*
+**Summary**
 
 Structured Content is organized according to a set format or schema, enhancing consistency, searchability, and reusability.
 
