@@ -20,6 +20,7 @@
 **Technical Documentation:** Manuals or guides following specific formats and using standardized terminologies and sections.
 
 ## Unstructured Authoring/Content
+
 **Definition:** Unstructured authoring involves creating content without a predefined format or strict guidelines. This approach is more flexible and free-form.
 
 ## Key Characteristics:
@@ -31,7 +32,9 @@
 **Complex Search and Retrieval:** Finding specific pieces of information within unstructured content can be more challenging because the content lacks a consistent format or metadata.
 
 **Manual Management:** Content management might require more manual effort to organize and update, as there’s no standardized system in place.
+
 **Examples:**
+
 Emails and Blog Posts: Typically free-form and not bound by a specific structure or template.
 
 Social Media Content: Posts on platforms like Twitter or Facebook are generally unstructured and can vary greatly in format and length.
