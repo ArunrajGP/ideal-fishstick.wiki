@@ -1,4 +1,4 @@
-# DITA stands for Darwin Information Typing Architecture.
+# DITA
  It's a standard for structuring and organizing technical documentation. Developed by IBM, DITA uses XML to define a way to create, manage, and deliver information. Here are some key aspects
 
 * **Modularity:** DITA encourages breaking down content into reusable pieces called "topics." Each topic covers a specific subject or concept, making it easier to manage and repurpose information.
