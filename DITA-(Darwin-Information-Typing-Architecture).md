@@ -1,9 +1,14 @@
 # DITA stands for Darwin Information Typing Architecture.
  It's a standard for structuring and organizing technical documentation. Developed by IBM, DITA uses XML to define a way to create, manage, and deliver information. Here are some key aspects
+
 * **Modularity:** DITA encourages breaking down content into reusable pieces called "topics." Each topic covers a specific subject or concept, making it easier to manage and repurpose information.
+
 * **Topic Types:** DITA provides predefined types of topics, such as "concept," "task," and "reference." This helps ensure consistency and clarity in documentation.
+
 * **Maps:** DITA uses "maps" to organize topics into a coherent structure. Maps can define the sequence and relationships between topics, enabling users to create documents, help systems, or other deliverables.
+
 * **Reuse:** By focusing on modular content, DITA promotes the reuse of information across different documents and formats, reducing redundancy and maintenance effort.
+
 * **Customization:** DITA allows for customization through the use of "specialization," where you can create your own topic types and elements to fit specific needs.
 
 # DITA Topics
@@ -329,32 +334,27 @@ By following these stages, the Software Documentation Life Cycle ensures that do
 
 ## Example of Applying These Rules
 
-For a user manual on software installation:
+### For a user manual on software installation:
 
-1.	Be Clear and Concise: “Click ‘Install’ to begin the installation process” rather than “In order to initiate the process of installation, you need to click on the ‘Install’ button.”
+1. **Be Clear and Concise:** “Click ‘Install’ to begin the installation process” rather than “In order to initiate the process of installation, you need to click on the ‘Install’ button.”
 
-2. Use a Logical Structure: Organize the manual into sections: Introduction, System Requirements, Installation Steps, Troubleshooting, and FAQ.
+2. **Use a Logical Structure:** Organize the manual into sections: Introduction, System Requirements, Installation Steps, Troubleshooting, and FAQ.
 
-3. Be Accurate and Precise: Provide exact steps for installation, including specific button names and options.
+3. **Be Accurate and Precise:** Provide exact steps for installation, including specific button names and options.
 
-4. Use Active Voice: “The installer prompts you to choose a directory” instead of “You are prompted by the installer to choose a directory.”
+4. **Use Active Voice:** “The installer prompts you to choose a directory” instead of “You are prompted by the installer to choose a directory.”
 
-5. Objective and Neutral: Avoid subjective statements like “This software is the best.” Stick to facts about features and benefits.
+5. **Objective and Neutral:** Avoid subjective statements like “This software is the best.” Stick to facts about features and benefits.
 
-6. Include Visuals When Necessary: Add screenshots of installation screens with annotations to guide users through each step.
+6. **Include Visuals When Necessary:** Add screenshots of installation screens with annotations to guide users through each step.
 
-7. Write for Usability: Use bulleted lists for installation steps and provide a table of contents for easy navigation.
+7. **Write for Usability:** Use bulleted lists for installation steps and provide a table of contents for easy navigation.
 
-8. Use Proper Grammar and Style: Ensure all text adheres to grammar rules and follows a consistent style guide.
+8.** Use Proper Grammar and Style:** Ensure all text adheres to grammar rules and follows a consistent style guide.
 
-9. Test and Review: Have users test the manual to ensure they can complete the installation process with the instructions provided.
+9. **Test and Review:** Have users test the manual to ensure they can complete the installation process with the instructions provided.
 
-10. Localization and Accessibility: Prepare the manual in multiple languages if necessary and ensure it meets accessibility standards.
+10. **Localization and Accessibility:** Prepare the manual in multiple languages if necessary and ensure it meets accessibility standards.
 
-11. Keep It Updated: Regularly update the manual to reflect new versions of the software and changes in installation procedures.
+11. **Keep It Updated:** Regularly update the manual to reflect new versions of the software and changes in installation procedures.
 
-> [!CAUTION]
-
-> [!NOTE]
-
-> [!TIP]
